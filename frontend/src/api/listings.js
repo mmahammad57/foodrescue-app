@@ -1,4 +1,4 @@
-import { API_BASE_URL, apiGet } from './client';
+import { API_BASE_URL, apiGet, fetchAllPages } from './client';
 
 const BACKEND_ORIGIN = API_BASE_URL.replace(/\/api$/, '');
 
@@ -61,6 +61,16 @@ export async function getListings(params = {}, options = {}) {
 }
 
 /**
+ * Fetch a single surplus batch by ID from GET /api/listings/:id.
+ */
+export async function getListingById(id, options = {}) {
+  const result = await apiGet(`/listings/${id}`, {
+    signal: options.signal,
+  });
+  return result?.data || null;
+}
+
+/**
  * Fetch all FoodRescue categories from GET /api/categories.
  */
 export async function getCategories(options = {}) {
@@ -76,4 +86,14 @@ export async function getListingAvailability(listingId, options = {}) {
     signal: options.signal,
   });
   return result?.data || [];
+}
+
+/**
+ * Fetch all reviews for a specific listing from GET /api/reviews?listingId=:id.
+ */
+export async function getListingReviews(listingId, options = {}) {
+  return fetchAllPages('/reviews', {
+    params: { listingId },
+    signal: options.signal,
+  });
 }
