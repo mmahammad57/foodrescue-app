@@ -7,6 +7,7 @@ import {
 import { EmptyState } from '../components/common/EmptyState';
 import { ErrorState } from '../components/common/ErrorState';
 import { LoadingState } from '../components/common/LoadingState';
+import { FavouriteButton } from '../components/favourites/FavouriteButton';
 import { ListingCard } from '../components/listings/ListingCard';
 import { ListingFilters } from '../components/listings/ListingFilters';
 import { Pagination } from '../components/listings/Pagination';
@@ -239,6 +240,7 @@ export function DiscoveryPage() {
                 categoryName={categoryNames[listing.categoryId] || ''}
                 businessName={businessNames[listing.providerId] || ''}
                 pickupWindow={pickupWindows[listing.id] || null}
+                actionSlot={<FavouriteButton listing={listing} />}
               />
             ))}
           </div>
