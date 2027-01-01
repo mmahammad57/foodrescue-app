@@ -1,0 +1,205 @@
+.reservation-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.reservation-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.reservation-card__title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.reservation-card__stock-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.reservation-banner {
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.reservation-banner--neutral {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.reservation-banner--info {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.reservation-banner--warning {
+  background: var(--color-accent-soft);
+  border-color: #fcd34d;
+  color: var(--color-accent-dark);
+}
+
+.reservation-banner--danger {
+  background: var(--color-danger-bg);
+  border-color: var(--color-danger-border);
+  color: var(--color-danger);
+}
+
+.reservation-banner--success {
+  background: var(--color-primary-soft);
+  border-color: #6ee7b7;
+  color: var(--color-primary-dark);
+}
+
+.reservation-banner__title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.reservation-banner__text {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.reservation-banner__actions {
+  margin-top: 0.45rem;
+}
+
+.reservation-banner__link {
+  font-size: 0.85rem;
+  padding: 0.45rem 0.85rem;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.reservation-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.reservation-form__label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.reservation-form__optional {
+  font-weight: 500;
+  color: var(--color-text-subtle);
+}
+
+.reservation-form__input,
+.reservation-form__textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.94rem;
+}
+
+.reservation-form__input--error {
+  border-color: var(--color-danger);
+  background: var(--color-danger-bg);
+}
+
+.reservation-form__textarea {
+  resize: vertical;
+}
+
+.reservation-form__error {
+  margin: 0;
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--color-danger);
+}
+
+.reservation-summary {
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+}
+
+.reservation-summary__heading {
+  margin: 0 0 0.65rem;
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.reservation-summary__list {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+
+.reservation-summary__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.reservation-summary__row dt {
+  color: var(--color-text-muted);
+}
+
+.reservation-summary__row dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-text);
+  text-align: right;
+}
+
+.reservation-summary__row--total {
+  padding-top: 0.55rem;
+  margin-top: 0.25rem;
+  border-top: 1px solid var(--color-border-strong);
+  font-size: 1rem;
+}
+
+.reservation-summary__row--total dt,
+.reservation-summary__row--total dd {
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.reservation-summary__row--savings dd {
+  font-weight: 800;
+  color: var(--color-primary-dark);
+}
+
+.reservation-form__submit {
+  width: 100%;
+  padding: 0.75rem 1.1rem;
+  font-size: 0.96rem;
+}
